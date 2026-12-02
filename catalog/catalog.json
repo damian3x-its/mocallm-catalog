@@ -1,0 +1,5453 @@
+{
+  "schema": 1,
+  "version": "2026.10.30.7",
+  "generatedAt": "2026-10-30T22:20:44.735Z",
+  "providers": [
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "regex",
+        "include": "flash|gemma",
+        "exclude": "image|tts|audio|live|embedding|aqa|imagen|veo|robotics|computer-use"
+      },
+      "id": "google",
+      "name": "Google AI Studio",
+      "tier": "free",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "signupUrl": "https://aistudio.google.com/apikey",
+      "docsUrl": "https://ai.google.dev/gemini-api/docs/rate-limits",
+      "keyHint": "AIza…",
+      "freeTier": "Gemini Flash / Flash-Lite and Gemma on the free tier: 5–15 RPM, 20–1,000 requests/day per model, no card.",
+      "logo": "providers/google.png",
+      "tutorial": {
+        "en": [
+          "Open https://aistudio.google.com/apikey — Sign in with your Google account",
+          "Click \"Get API key\" → \"Create API key\" (any Google Cloud project works)",
+          "In MocaLLM open Providers → Free → Google AI Studio → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://aistudio.google.com/apikey — Autentifică-te cu contul Google",
+          "Apasă „Get API key” → „Create API key” (orice proiect Google Cloud merge)",
+          "În MocaLLM deschide Furnizori → Gratuite → Google AI Studio → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Free-tier prompts may be used by Google to improve its products; don't send private data. Limits are per model and per day (see the docs link).",
+        "ro": "Prompturile din planul gratuit pot fi folosite de Google pentru a-și îmbunătăți produsele; nu trimite date private. Limitele sunt pe model și pe zi (vezi linkul de documentație)."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "regex",
+        "exclude": "whisper|tts|guard|orpheus|playai|safeguard|distil"
+      },
+      "id": "groq",
+      "name": "Groq",
+      "tier": "free",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "signupUrl": "https://console.groq.com/keys",
+      "docsUrl": "https://console.groq.com/docs/rate-limits",
+      "keyHint": "gsk_…",
+      "freeTier": "Very fast inference. 30–60 RPM, 1,000–14,400 requests/day per model, no card.",
+      "logo": "providers/groq.png",
+      "tutorial": {
+        "en": [
+          "Open https://console.groq.com/keys — Sign up with Google, GitHub or email",
+          "Open \"API Keys\" → \"Create API Key\"",
+          "In MocaLLM open Providers → Free → Groq → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://console.groq.com/keys — Creează cont cu Google, GitHub sau email",
+          "Deschide „API Keys” → „Create API Key”",
+          "În MocaLLM deschide Furnizori → Gratuite → Groq → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "all"
+      },
+      "id": "cerebras",
+      "name": "Cerebras",
+      "tier": "free",
+      "baseUrl": "https://api.cerebras.ai/v1",
+      "signupUrl": "https://cloud.cerebras.ai/",
+      "docsUrl": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "keyHint": "csk-…",
+      "freeTier": "Fastest tokens/sec. 30 RPM, 60k tokens/min, 1M tokens/day, no card.",
+      "logo": "providers/cerebras.png",
+      "tutorial": {
+        "en": [
+          "Open https://cloud.cerebras.ai/ — Sign up with Google, GitHub or email",
+          "Open \"API Keys\" in the left menu and copy your key",
+          "In MocaLLM open Providers → Free → Cerebras → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://cloud.cerebras.ai/ — Creează cont cu Google, GitHub sau email",
+          "Deschide „API Keys” din meniul din stânga și copiază cheia",
+          "În MocaLLM deschide Furnizori → Gratuite → Cerebras → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "regex",
+        "exclude": "embed|moderation|ocr|transcribe|voxtral"
+      },
+      "id": "mistral",
+      "name": "Mistral AI",
+      "tier": "free",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "signupUrl": "https://console.mistral.ai/api-keys",
+      "docsUrl": "https://docs.mistral.ai/deployment/laplateforme/tier/",
+      "keyHint": "32-character key",
+      "freeTier": "\"Experiment\" plan: every model, ~1 request/s, 500k tokens/min, 1B tokens/month. Phone verification, no card.",
+      "logo": "providers/mistral.png",
+      "tutorial": {
+        "en": [
+          "Open https://console.mistral.ai/api-keys — Create an account, then choose the free \"Experiment\" plan (needs phone verification, no card)",
+          "Open \"API Keys\" → \"Create new key\"",
+          "In MocaLLM open Providers → Free → Mistral AI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://console.mistral.ai/api-keys — Creează un cont și alege planul gratuit „Experiment” (cere verificare prin telefon, fără card)",
+          "Deschide „API Keys” → „Create new key”",
+          "În MocaLLM deschide Furnizori → Gratuite → Mistral AI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "On the Experiment plan your requests may be used to train models.",
+        "ro": "Pe planul Experiment cererile tale pot fi folosite la antrenarea modelelor."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "openrouter-free"
+      },
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "tier": "free",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "signupUrl": "https://openrouter.ai/settings/keys",
+      "docsUrl": "https://openrouter.ai/models?max_price=0",
+      "keyHint": "sk-or-v1-…",
+      "freeTier": "All \":free\" models: 20 RPM, 50 requests/day (1,000/day after a one-time $10 top-up).",
+      "headers": {
+        "HTTP-Referer": "https://github.com/AndrasBogdanAndrei/mocallm",
+        "X-Title": "MocaLLM"
+      },
+      "logo": "providers/openrouter.png",
+      "tutorial": {
+        "en": [
+          "Open https://openrouter.ai/settings/keys and create a free account",
+          "Open \"Keys\" → \"Create Key\" (leave the credit limit empty)",
+          "In MocaLLM open Providers → Free → OpenRouter → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://openrouter.ai/settings/keys și creează-ți un cont gratuit",
+          "Deschide „Keys” → „Create Key” (lasă limita de credit goală)",
+          "În MocaLLM deschide Furnizori → Gratuite → OpenRouter → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Only models ending in \":free\" are used. 50 free requests/day; a one-time $10 top-up raises it to 1,000/day.",
+        "ro": "Se folosesc doar modelele care se termină în „:free”. 50 de cereri gratuite pe zi; o încărcare unică de 10 $ crește limita la 1.000/zi."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "regex",
+        "exclude": "embed|rerank|retriever|guard|safety|reward|clip|parse|ocr|grounding|deplot|kosmos|paligemma|vila|neva|fuyu|detector|cosmos|riva|parakeet|canary|audio|tts|asr|bge|nemoretriever|topic|pii|jailbreak|calibration"
+      },
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "tier": "free",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "signupUrl": "https://build.nvidia.com/settings/api-keys",
+      "docsUrl": "https://build.nvidia.com/models",
+      "keyHint": "nvapi-…",
+      "freeTier": "Free developer access to hosted open models, 40 RPM.",
+      "logo": "providers/nvidia.png",
+      "tutorial": {
+        "en": [
+          "Open https://build.nvidia.com/settings/api-keys — Create an NVIDIA account (phone verification may be required)",
+          "Open \"API Keys\" → \"Generate API Key\"",
+          "In MocaLLM open Providers → Free → NVIDIA NIM → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://build.nvidia.com/settings/api-keys — Creează un cont NVIDIA (poate cere verificare prin telefon)",
+          "Deschide „API Keys” → „Generate API Key”",
+          "În MocaLLM deschide Furnizori → Gratuite → NVIDIA NIM → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "cloudflare",
+      "name": "Cloudflare Workers AI",
+      "tier": "free",
+      "baseUrl": "https://api.cloudflare.com/client/v4/accounts/{account}/ai/v1",
+      "signupUrl": "https://dash.cloudflare.com/profile/api-tokens",
+      "docsUrl": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "keyHint": "API token with Workers AI permission",
+      "accountField": "Account ID",
+      "freeTier": "10,000 neurons/day free on every account.",
+      "logo": "providers/cloudflare.png",
+      "tutorial": {
+        "en": [
+          "Open https://dash.cloudflare.com/profile/api-tokens and create a free account",
+          "Create a token with the \"Workers AI\" template, then copy your Account ID from the dashboard home (right side)",
+          "In MocaLLM open Providers → Free → Cloudflare Workers AI → Connect, paste the key and the Account ID and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://dash.cloudflare.com/profile/api-tokens și creează-ți un cont gratuit",
+          "Creează un token cu șablonul „Workers AI”, apoi copiază Account ID de pe pagina principală a dashboardului (în dreapta)",
+          "În MocaLLM deschide Furnizori → Gratuite → Cloudflare Workers AI → Conectează, lipește cheia și Account ID și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Paste the token as the key and the Account ID in the extra field.",
+        "ro": "Lipește tokenul ca cheie și Account ID în câmpul suplimentar."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "all"
+      },
+      "id": "sambanova",
+      "name": "SambaNova Cloud",
+      "tier": "free",
+      "baseUrl": "https://api.sambanova.ai/v1",
+      "signupUrl": "https://cloud.sambanova.ai/apis",
+      "docsUrl": "https://docs.sambanova.ai/cloud/docs/get-started/rate-limits",
+      "keyHint": "API key",
+      "freeTier": "Free tier: 20 RPM, 20 requests/day per model, 200k tokens/day.",
+      "logo": "providers/sambanova.png",
+      "tutorial": {
+        "en": [
+          "Open https://cloud.sambanova.ai/apis and create a free account",
+          "Open \"APIs\" and create a key",
+          "In MocaLLM open Providers → Free → SambaNova Cloud → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://cloud.sambanova.ai/apis și creează-ți un cont gratuit",
+          "Deschide „APIs” și creează o cheie",
+          "În MocaLLM deschide Furnizori → Gratuite → SambaNova Cloud → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "cohere",
+      "name": "Cohere",
+      "tier": "free",
+      "baseUrl": "https://api.cohere.ai/compatibility/v1",
+      "signupUrl": "https://dashboard.cohere.com/api-keys",
+      "docsUrl": "https://docs.cohere.com/docs/rate-limits",
+      "keyHint": "trial key",
+      "freeTier": "Trial key: 20 RPM, 1,000 calls/month (non-production use).",
+      "logo": "providers/cohere.png",
+      "tutorial": {
+        "en": [
+          "Open https://dashboard.cohere.com/api-keys and create a free account",
+          "Open \"API Keys\" and copy the Trial key",
+          "In MocaLLM open Providers → Free → Cohere → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://dashboard.cohere.com/api-keys și creează-ți un cont gratuit",
+          "Deschide „API Keys” și copiază cheia Trial",
+          "În MocaLLM deschide Furnizori → Gratuite → Cohere → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Trial keys are free but meant for testing, not production.",
+        "ro": "Cheile Trial sunt gratuite, dar sunt pentru testare, nu pentru producție."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "zhipu",
+      "name": "Z.ai (Zhipu GLM)",
+      "tier": "free",
+      "baseUrl": "https://api.z.ai/api/paas/v4",
+      "signupUrl": "https://z.ai/manage-apikey/apikey-list",
+      "docsUrl": "https://docs.z.ai/guides/overview/pricing",
+      "keyHint": "id.secret",
+      "freeTier": "GLM Flash models are free (GLM-4.7-Flash, GLM-4.6V-Flash).",
+      "logo": "providers/zhipu.png",
+      "tutorial": {
+        "en": [
+          "Open https://z.ai/manage-apikey/apikey-list — Create an account on z.ai (international site)",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Z.ai (Zhipu GLM) → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://z.ai/manage-apikey/apikey-list — Creează un cont pe z.ai (site-ul internațional)",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Z.ai (Zhipu GLM) → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "huggingface",
+      "name": "Hugging Face",
+      "tier": "free",
+      "baseUrl": "https://router.huggingface.co/v1",
+      "signupUrl": "https://huggingface.co/settings/tokens",
+      "docsUrl": "https://huggingface.co/docs/inference-providers/pricing",
+      "keyHint": "hf_…",
+      "freeTier": "Monthly free credits on the Inference Providers router (small).",
+      "logo": "providers/huggingface.png",
+      "tutorial": {
+        "en": [
+          "Open https://huggingface.co/settings/tokens and create a free account",
+          "Create a \"Fine-grained\" token with \"Make calls to Inference Providers\" enabled",
+          "In MocaLLM open Providers → Free → Hugging Face → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://huggingface.co/settings/tokens și creează-ți un cont gratuit",
+          "Creează un token „Fine-grained” cu opțiunea „Make calls to Inference Providers” bifată",
+          "În MocaLLM deschide Furnizori → Gratuite → Hugging Face → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "ollama-cloud",
+      "name": "Ollama Cloud",
+      "tier": "free",
+      "baseUrl": "https://ollama.com/v1",
+      "signupUrl": "https://ollama.com/settings/keys",
+      "docsUrl": "https://ollama.com/pricing",
+      "keyHint": "Ollama API key",
+      "freeTier": "Free plan with hourly/weekly GPU-time limits on large open models.",
+      "logo": "providers/ollama-cloud.png",
+      "tutorial": {
+        "en": [
+          "Open https://ollama.com/settings/keys and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Ollama Cloud → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://ollama.com/settings/keys și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Ollama Cloud → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "tier": "free",
+      "baseUrl": "https://api.siliconflow.com/v1",
+      "signupUrl": "https://cloud.siliconflow.com/account/ak",
+      "docsUrl": "https://siliconflow.com/pricing",
+      "keyHint": "sk-…",
+      "freeTier": "Several small models are free of charge.",
+      "logo": "providers/siliconflow.png",
+      "tutorial": {
+        "en": [
+          "Open https://cloud.siliconflow.com/account/ak and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → SiliconFlow → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://cloud.siliconflow.com/account/ak și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → SiliconFlow → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "none",
+      "keyless": true,
+      "discovery": {
+        "enabled": true,
+        "filter": "regex",
+        "exclude": "guard|embed|bge|whisper|tts|diffusion|vl-"
+      },
+      "id": "ovh",
+      "name": "OVHcloud AI Endpoints",
+      "tier": "free",
+      "baseUrl": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+      "signupUrl": "https://endpoints.ai.cloud.ovh.net/",
+      "docsUrl": "https://help.ovhcloud.com/csm/en-gb-public-cloud-ai-endpoints-capabilities",
+      "freeTier": "No key needed: anonymous access, ~2 requests/min per model per IP.",
+      "logo": "providers/ovh.png",
+      "tutorial": {
+        "en": [
+          "Nothing to do: it works without an account and is switched on by default",
+          "In MocaLLM open Providers → Free → OVHcloud AI Endpoints to switch it off or on, or press \"Discover models\" to refresh its list"
+        ],
+        "ro": [
+          "Nu trebuie să faci nimic: merge fără cont și e pornit implicit",
+          "În MocaLLM deschide Furnizori → Gratuite → OVHcloud AI Endpoints ca să-l oprești sau să-l pornești, sau apasă „Descoperă modele” ca să-i reîmprospătezi lista"
+        ]
+      },
+      "notes": {
+        "en": "Anonymous access is limited to about 2 requests per minute per model.",
+        "ro": "Accesul anonim e limitat la circa 2 cereri pe minut pentru fiecare model."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "none",
+      "keyless": true,
+      "discovery": {
+        "enabled": true,
+        "filter": "suffix-free",
+        "url": "https://api.kilo.ai/api/gateway/models"
+      },
+      "id": "kilo",
+      "name": "Kilo Gateway",
+      "tier": "free",
+      "baseUrl": "https://api.kilo.ai/api/gateway/v1",
+      "signupUrl": "https://kilo.ai/",
+      "docsUrl": "https://kilo.ai/docs",
+      "freeTier": "No key needed for \":free\" routes, ~200 requests/hour per IP. Free prompts may be logged by the gateway.",
+      "logo": "providers/kilo.png",
+      "tutorial": {
+        "en": [
+          "Nothing to do: it works without an account and is switched on by default",
+          "In MocaLLM open Providers → Free → Kilo Gateway to switch it off or on, or press \"Discover models\" to refresh its list"
+        ],
+        "ro": [
+          "Nu trebuie să faci nimic: merge fără cont și e pornit implicit",
+          "În MocaLLM deschide Furnizori → Gratuite → Kilo Gateway ca să-l oprești sau să-l pornești, sau apasă „Descoperă modele” ca să-i reîmprospătezi lista"
+        ]
+      },
+      "notes": {
+        "en": "Free prompts may be logged by the gateway for training. Don't send private data.",
+        "ro": "Prompturile gratuite pot fi înregistrate de gateway pentru antrenare. Nu trimite date private."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": true,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "llm7",
+      "name": "LLM7",
+      "tier": "free",
+      "baseUrl": "https://api.llm7.io/v1",
+      "signupUrl": "https://token.llm7.io/",
+      "docsUrl": "https://llm7.io/",
+      "keyHint": "optional token for higher limits",
+      "freeTier": "Works without a key for basic models (~100 requests/hour); a free token raises limits.",
+      "logo": "providers/llm7.png",
+      "tutorial": {
+        "en": [
+          "Open https://token.llm7.io/ and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → LLM7 → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Optional: without a key it already works with lower limits"
+        ],
+        "ro": [
+          "Deschide https://token.llm7.io/ și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → LLM7 → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Opțional: fără cheie merge deja, cu limite mai mici"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "none",
+      "keyless": true,
+      "discovery": {
+        "enabled": true,
+        "filter": "all"
+      },
+      "id": "ollama",
+      "name": "Ollama (local)",
+      "tier": "local",
+      "baseUrl": "http://127.0.0.1:11434/v1",
+      "signupUrl": "https://ollama.com/download",
+      "docsUrl": "https://github.com/ollama/ollama/blob/main/docs/openai.md",
+      "freeTier": "Runs on your computer. Unlimited and private.",
+      "logo": "providers/ollama.png",
+      "tutorial": {
+        "en": [
+          "Install Ollama from https://ollama.com/download",
+          "Download a model in a terminal, e.g. \"ollama pull llama3.2\" (or qwen3, gemma3, gpt-oss)",
+          "Make sure Ollama is running (it starts with your computer)",
+          "In MocaLLM open Providers → Local & CLI → Ollama (local), switch it on and press \"Discover models\"",
+          "Your local models now appear in Models and are used by \"auto\" — free, unlimited and private"
+        ],
+        "ro": [
+          "Instalează Ollama de pe https://ollama.com/download",
+          "Descarcă un model din terminal, de ex. „ollama pull llama3.2” (sau qwen3, gemma3, gpt-oss)",
+          "Asigură-te că Ollama rulează (pornește odată cu calculatorul)",
+          "În MocaLLM deschide Furnizori → Local și CLI → Ollama (local), pornește-l și apasă „Descoperă modele”",
+          "Modelele locale apar acum în Modele și sunt folosite de „auto” — gratuit, nelimitat și privat"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "none",
+      "keyless": true,
+      "discovery": {
+        "enabled": true,
+        "filter": "all"
+      },
+      "id": "lmstudio",
+      "name": "LM Studio (local)",
+      "tier": "local",
+      "baseUrl": "http://127.0.0.1:1234/v1",
+      "signupUrl": "https://lmstudio.ai/",
+      "docsUrl": "https://lmstudio.ai/docs/app/api/endpoints/openai",
+      "freeTier": "Runs on your computer. Unlimited and private.",
+      "logo": "providers/lmstudio.png",
+      "tutorial": {
+        "en": [
+          "Install LM Studio from https://lmstudio.ai and download a model in it",
+          "Open the \"Developer\" tab and press \"Start Server\" (port 1234)",
+          "In MocaLLM open Providers → Local & CLI → LM Studio (local), switch it on and press \"Discover models\"",
+          "Your local models now appear in Models and are used by \"auto\" — free, unlimited and private"
+        ],
+        "ro": [
+          "Instalează LM Studio de pe https://lmstudio.ai și descarcă un model din el",
+          "Deschide tabul „Developer” și apasă „Start Server” (portul 1234)",
+          "În MocaLLM deschide Furnizori → Local și CLI → LM Studio (local), pornește-l și apasă „Descoperă modele”",
+          "Modelele locale apar acum în Modele și sunt folosite de „auto” — gratuit, nelimitat și privat"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "none",
+      "keyless": true,
+      "discovery": {
+        "enabled": true,
+        "filter": "all"
+      },
+      "id": "llamacpp",
+      "name": "llama.cpp server (local)",
+      "tier": "local",
+      "baseUrl": "http://127.0.0.1:8080/v1",
+      "signupUrl": "https://github.com/ggml-org/llama.cpp",
+      "docsUrl": "https://github.com/ggml-org/llama.cpp/tree/master/tools/server",
+      "freeTier": "Runs on your computer. Unlimited and private.",
+      "logo": "providers/llamacpp.png",
+      "tutorial": {
+        "en": [
+          "Download llama.cpp from https://github.com/ggml-org/llama.cpp/releases and a GGUF model",
+          "Start the server: \"llama-server -m model.gguf --port 8080\"",
+          "In MocaLLM open Providers → Local & CLI → llama.cpp server (local), switch it on and press \"Discover models\"",
+          "Your local models now appear in Models and are used by \"auto\" — free, unlimited and private"
+        ],
+        "ro": [
+          "Descarcă llama.cpp de pe https://github.com/ggml-org/llama.cpp/releases și un model GGUF",
+          "Pornește serverul: „llama-server -m model.gguf --port 8080”",
+          "În MocaLLM deschide Furnizori → Local și CLI → llama.cpp server (local), pornește-l și apasă „Descoperă modele”",
+          "Modelele locale apar acum în Modele și sunt folosite de „auto” — gratuit, nelimitat și privat"
+        ]
+      }
+    },
+    {
+      "id": "gemini-cli",
+      "name": "Gemini CLI",
+      "tier": "free",
+      "kind": "cli",
+      "baseUrl": "",
+      "auth": "none",
+      "keyless": true,
+      "signupUrl": "https://github.com/google-gemini/gemini-cli",
+      "docsUrl": "https://github.com/google-gemini/gemini-cli",
+      "freeTier": "Uses your installed Gemini CLI. Free with a personal Google account login (daily limits apply).",
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "cli": {
+        "command": "gemini",
+        "args": [
+          "--output-format",
+          "json",
+          "--approval-mode",
+          "plan",
+          "-p",
+          "Reply to the conversation above as the assistant."
+        ],
+        "fullArgs": [
+          "--output-format",
+          "json",
+          "--approval-mode",
+          "yolo",
+          "--skip-trust",
+          "-p",
+          "Reply to the conversation above as the assistant."
+        ],
+        "parse": "gemini-json",
+        "modelFlag": "-m"
+      },
+      "logo": "providers/gemini-cli.png",
+      "tutorial": {
+        "en": [
+          "Install Node.js, then run \"npm install -g @google/gemini-cli\"",
+          "Run \"gemini\" once in a terminal and sign in with your personal Google account",
+          "In MocaLLM open Providers → Local & CLI → Gemini CLI and switch it on, then press Test to check the CLI is found",
+          "Use it as a model (\"gemini-cli/gemini-cli\") or choose it as the Central coordinator in Settings"
+        ],
+        "ro": [
+          "Instalează Node.js, apoi rulează „npm install -g @google/gemini-cli”",
+          "Rulează o dată „gemini” într-un terminal și autentifică-te cu contul Google personal",
+          "În MocaLLM deschide Furnizori → Local și CLI → Gemini CLI și pornește-l, apoi apasă Test ca să verifici că CLI-ul e găsit",
+          "Folosește-l ca model („gemini-cli/gemini-cli”) sau alege-l drept Coordonator central în Setări"
+        ]
+      }
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code (subscription)",
+      "tier": "paid",
+      "kind": "cli",
+      "baseUrl": "",
+      "auth": "none",
+      "keyless": true,
+      "signupUrl": "https://docs.anthropic.com/en/docs/claude-code/setup",
+      "docsUrl": "https://docs.anthropic.com/en/docs/claude-code/cli-reference",
+      "freeTier": "Uses your installed `claude` CLI and its Pro/Max subscription. No API key needed.",
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "cli": {
+        "command": "claude",
+        "args": [
+          "-p",
+          "--output-format",
+          "json",
+          "--tools",
+          "",
+          "--no-session-persistence"
+        ],
+        "fullArgs": [
+          "-p",
+          "--output-format",
+          "json",
+          "--dangerously-skip-permissions",
+          "--no-session-persistence"
+        ],
+        "parse": "claude-json",
+        "modelFlag": "--model"
+      },
+      "logo": "providers/claude-code.png",
+      "tutorial": {
+        "en": [
+          "Install Claude Code: \"npm install -g @anthropic-ai/claude-code\" (or the native installer from the docs)",
+          "Run \"claude\" once and sign in with your Pro or Max subscription",
+          "In MocaLLM open Providers → Local & CLI → Claude Code (subscription) and switch it on, then press Test to check the CLI is found",
+          "Use it as a model (\"claude-code/claude-code\") or choose it as the Central coordinator in Settings",
+          "It counts as paid: set the paid policy in Settings, or pick it only as coordinator"
+        ],
+        "ro": [
+          "Instalează Claude Code: „npm install -g @anthropic-ai/claude-code” (sau installerul nativ din documentație)",
+          "Rulează o dată „claude” și autentifică-te cu abonamentul Pro sau Max",
+          "În MocaLLM deschide Furnizori → Local și CLI → Claude Code (subscription) și pornește-l, apoi apasă Test ca să verifici că CLI-ul e găsit",
+          "Folosește-l ca model („claude-code/claude-code”) sau alege-l drept Coordonator central în Setări",
+          "Contează ca plătit: setează politica pentru plătite în Setări sau alege-l doar drept coordonator"
+        ]
+      }
+    },
+    {
+      "id": "codex-cli",
+      "name": "Codex CLI (ChatGPT subscription)",
+      "tier": "paid",
+      "kind": "cli",
+      "baseUrl": "",
+      "auth": "none",
+      "keyless": true,
+      "signupUrl": "https://github.com/openai/codex",
+      "docsUrl": "https://github.com/openai/codex",
+      "freeTier": "Uses your installed `codex` CLI signed in with ChatGPT. No API key needed.",
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "cli": {
+        "command": "codex",
+        "args": [
+          "exec",
+          "--skip-git-repo-check",
+          "--sandbox",
+          "read-only",
+          "--color",
+          "never",
+          "-"
+        ],
+        "fullArgs": [
+          "exec",
+          "--skip-git-repo-check",
+          "--dangerously-bypass-approvals-and-sandbox",
+          "--color",
+          "never",
+          "-"
+        ],
+        "parse": "text",
+        "modelFlag": "-m"
+      },
+      "logo": "providers/codex-cli.png",
+      "tutorial": {
+        "en": [
+          "Install Codex CLI: \"npm install -g @openai/codex\"",
+          "Run \"codex\" once and sign in with your ChatGPT account",
+          "In MocaLLM open Providers → Local & CLI → Codex CLI (ChatGPT subscription) and switch it on, then press Test to check the CLI is found",
+          "Use it as a model (\"codex-cli/codex-cli\") or choose it as the Central coordinator in Settings",
+          "It counts as paid: set the paid policy in Settings, or pick it only as coordinator"
+        ],
+        "ro": [
+          "Instalează Codex CLI: „npm install -g @openai/codex”",
+          "Rulează o dată „codex” și autentifică-te cu contul ChatGPT",
+          "În MocaLLM deschide Furnizori → Local și CLI → Codex CLI (ChatGPT subscription) și pornește-l, apoi apasă Test ca să verifici că CLI-ul e găsit",
+          "Folosește-l ca model („codex-cli/codex-cli”) sau alege-l drept Coordonator central în Setări",
+          "Contează ca plătit: setează politica pentru plătite în Setări sau alege-l doar drept coordonator"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "regex",
+        "include": "^(gpt|o\\d|codex|chatgpt)",
+        "exclude": "audio|realtime|tts|transcribe|image|search|instruct|embedding|moderation|dall|whisper|davinci|babbage|preview-\\d{4}"
+      },
+      "id": "openai",
+      "name": "OpenAI",
+      "tier": "paid",
+      "baseUrl": "https://api.openai.com/v1",
+      "signupUrl": "https://platform.openai.com/api-keys",
+      "docsUrl": "https://platform.openai.com/docs/models",
+      "keyHint": "sk-…",
+      "freeTier": "Pay as you go with your own key.",
+      "logo": "providers/openai.png",
+      "tutorial": {
+        "en": [
+          "Open https://platform.openai.com/api-keys and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → OpenAI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://platform.openai.com/api-keys și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → OpenAI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic (Claude API)",
+      "tier": "paid",
+      "kind": "anthropic",
+      "baseUrl": "https://api.anthropic.com/v1",
+      "auth": "x-api-key",
+      "keyless": false,
+      "signupUrl": "https://console.anthropic.com/settings/keys",
+      "docsUrl": "https://docs.anthropic.com/en/docs/about-claude/models",
+      "keyHint": "sk-ant-…",
+      "freeTier": "Pay as you go with your own key.",
+      "discovery": {
+        "enabled": true,
+        "filter": "all"
+      },
+      "logo": "providers/anthropic.png",
+      "tutorial": {
+        "en": [
+          "Open https://console.anthropic.com/settings/keys and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → Anthropic (Claude API) → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://console.anthropic.com/settings/keys și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → Anthropic (Claude API) → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "regex",
+        "include": "gemini",
+        "exclude": "image|tts|audio|live|embedding|aqa|imagen|veo|robotics|computer-use"
+      },
+      "id": "google-paid",
+      "name": "Google Gemini (paid tier)",
+      "tier": "paid",
+      "baseUrl": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "signupUrl": "https://aistudio.google.com/apikey",
+      "docsUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "keyHint": "AIza… (billing enabled)",
+      "freeTier": "Pay as you go: every Gemini model incl. Pro.",
+      "logo": "providers/google-paid.png",
+      "tutorial": {
+        "en": [
+          "Open https://aistudio.google.com/apikey and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → Google Gemini (paid tier) → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://aistudio.google.com/apikey și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → Google Gemini (paid tier) → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "regex",
+        "exclude": "image|imagine|video"
+      },
+      "id": "xai",
+      "name": "xAI (Grok)",
+      "tier": "paid",
+      "baseUrl": "https://api.x.ai/v1",
+      "signupUrl": "https://console.x.ai/",
+      "docsUrl": "https://docs.x.ai/docs/models",
+      "keyHint": "xai-…",
+      "freeTier": "Pay as you go with your own key.",
+      "logo": "providers/xai.png",
+      "tutorial": {
+        "en": [
+          "Open https://console.x.ai/ and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → xAI (Grok) → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://console.x.ai/ și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → xAI (Grok) → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "all"
+      },
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "tier": "paid",
+      "baseUrl": "https://api.deepseek.com/v1",
+      "signupUrl": "https://platform.deepseek.com/api_keys",
+      "docsUrl": "https://api-docs.deepseek.com/",
+      "keyHint": "sk-…",
+      "freeTier": "Pay as you go, very cheap.",
+      "logo": "providers/deepseek.png",
+      "tutorial": {
+        "en": [
+          "Open https://platform.deepseek.com/api_keys and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → DeepSeek → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://platform.deepseek.com/api_keys și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → DeepSeek → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "all"
+      },
+      "id": "moonshot",
+      "name": "Moonshot (Kimi)",
+      "tier": "paid",
+      "baseUrl": "https://api.moonshot.ai/v1",
+      "signupUrl": "https://platform.moonshot.ai/console/api-keys",
+      "docsUrl": "https://platform.moonshot.ai/docs",
+      "keyHint": "sk-…",
+      "freeTier": "Pay as you go with your own key.",
+      "logo": "providers/moonshot.png",
+      "tutorial": {
+        "en": [
+          "Open https://platform.moonshot.ai/console/api-keys and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → Moonshot (Kimi) → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://platform.moonshot.ai/console/api-keys și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → Moonshot (Kimi) → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "together",
+      "name": "Together AI",
+      "tier": "paid",
+      "baseUrl": "https://api.together.xyz/v1",
+      "signupUrl": "https://api.together.ai/settings/api-keys",
+      "docsUrl": "https://docs.together.ai/docs/serverless-models",
+      "keyHint": "tgp_…",
+      "freeTier": "Pay as you go with your own key.",
+      "logo": "providers/together.png",
+      "tutorial": {
+        "en": [
+          "Open https://api.together.ai/settings/api-keys and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → Together AI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://api.together.ai/settings/api-keys și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → Together AI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "fireworks",
+      "name": "Fireworks AI",
+      "tier": "paid",
+      "baseUrl": "https://api.fireworks.ai/inference/v1",
+      "signupUrl": "https://fireworks.ai/account/api-keys",
+      "docsUrl": "https://fireworks.ai/models",
+      "keyHint": "fw_…",
+      "freeTier": "Pay as you go with your own key.",
+      "logo": "providers/fireworks.png",
+      "tutorial": {
+        "en": [
+          "Open https://fireworks.ai/account/api-keys and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → Fireworks AI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://fireworks.ai/account/api-keys și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → Fireworks AI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": false,
+        "filter": "none"
+      },
+      "id": "perplexity",
+      "name": "Perplexity",
+      "tier": "paid",
+      "baseUrl": "https://api.perplexity.ai",
+      "signupUrl": "https://www.perplexity.ai/settings/api",
+      "docsUrl": "https://docs.perplexity.ai/",
+      "keyHint": "pplx-…",
+      "freeTier": "Pay as you go; answers with live web search.",
+      "logo": "providers/perplexity.png",
+      "tutorial": {
+        "en": [
+          "Open https://www.perplexity.ai/settings/api and create a free account",
+          "Add a payment method or credits in the billing section",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Paid → Perplexity → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity",
+          "Choose in Settings → Paid providers when it may be used (never / only as fallback / prefer)"
+        ],
+        "ro": [
+          "Deschide https://www.perplexity.ai/settings/api și creează-ți un cont gratuit",
+          "Adaugă o metodă de plată sau credit în secțiunea de facturare",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Plătite → Perplexity → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită",
+          "Alege în Setări → Furnizori plătiți când poate fi folosit (niciodată / doar ca rezervă / preferat)"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "pollinations",
+      "name": "Pollinations",
+      "tier": "free",
+      "baseUrl": "https://gen.pollinations.ai/v1",
+      "signupUrl": "https://enter.pollinations.ai",
+      "docsUrl": "https://enter.pollinations.ai",
+      "keyHint": "API key",
+      "freeTier": "Free publishable key; shared free capacity that refills every hour.",
+      "logo": "providers/pollinations.png",
+      "tutorial": {
+        "en": [
+          "Open https://enter.pollinations.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Pollinations → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://enter.pollinations.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Pollinations → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "aihorde",
+      "name": "AI Horde",
+      "tier": "free",
+      "baseUrl": "https://oai.aihorde.net/v1",
+      "signupUrl": "https://aihorde.net/register",
+      "docsUrl": "https://aihorde.net/register",
+      "keyHint": "0000000000 (anonymous) or your key",
+      "freeTier": "Crowd-sourced volunteer GPUs. Free, slow; use the key 0000000000 for anonymous access or register for priority.",
+      "logo": "providers/aihorde.png",
+      "tutorial": {
+        "en": [
+          "Open https://aihorde.net/register and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → AI Horde → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://aihorde.net/register și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → AI Horde → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Anonymous key 0000000000 works but gets the lowest priority; answers can take minutes.",
+        "ro": "Cheia anonimă 0000000000 merge, dar are prioritatea cea mai mică; răspunsurile pot dura minute."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "llmtr",
+      "name": "LLMTR",
+      "tier": "free",
+      "baseUrl": "https://llmtr.com/v1",
+      "signupUrl": "https://llmtr.com",
+      "docsUrl": "https://llmtr.com",
+      "keyHint": "API key",
+      "freeTier": "Daily free-model quotas.",
+      "logo": "providers/llmtr.png",
+      "tutorial": {
+        "en": [
+          "Open https://llmtr.com and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → LLMTR → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://llmtr.com și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → LLMTR → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "gizmo",
+      "name": "Gizmo",
+      "tier": "free",
+      "baseUrl": "https://api.gizmoplatforms.com/api/v1",
+      "signupUrl": "https://gizmoplatforms.com/developers",
+      "docsUrl": "https://gizmoplatforms.com/developers",
+      "keyHint": "API key",
+      "freeTier": "Monthly free-model request allowance.",
+      "logo": "providers/gizmo.png",
+      "tutorial": {
+        "en": [
+          "Open https://gizmoplatforms.com/developers and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Gizmo → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://gizmoplatforms.com/developers și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Gizmo → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "blockrun",
+      "name": "BlockRun",
+      "tier": "free",
+      "baseUrl": "https://api.blockrun.ai/v1",
+      "signupUrl": "https://user.blockrun.ai/dashboard/keys",
+      "docsUrl": "https://user.blockrun.ai/dashboard/keys",
+      "keyHint": "API key",
+      "freeTier": "Several zero-priced models.",
+      "logo": "providers/blockrun.png",
+      "tutorial": {
+        "en": [
+          "Open https://user.blockrun.ai/dashboard/keys and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → BlockRun → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://user.blockrun.ai/dashboard/keys și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → BlockRun → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "speka",
+      "name": "Speka",
+      "tier": "free",
+      "baseUrl": "https://speka.me/v1",
+      "signupUrl": "https://speka.me/dashboard/keys",
+      "docsUrl": "https://speka.me/dashboard/keys",
+      "keyHint": "API key",
+      "freeTier": "Shared monthly free credits.",
+      "logo": "providers/speka.png",
+      "tutorial": {
+        "en": [
+          "Open https://speka.me/dashboard/keys and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Speka → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://speka.me/dashboard/keys și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Speka → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "kenari",
+      "name": "Kenari",
+      "tier": "free",
+      "baseUrl": "https://kenari.id/v1",
+      "signupUrl": "https://kenari.id",
+      "docsUrl": "https://kenari.id",
+      "keyHint": "API key",
+      "freeTier": "Shared daily free chat quota.",
+      "logo": "providers/kenari.png",
+      "tutorial": {
+        "en": [
+          "Open https://kenari.id and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Kenari → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://kenari.id și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Kenari → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "kiosapi",
+      "name": "KiosAPI",
+      "tier": "free",
+      "baseUrl": "https://api.kiosapi.id/v1",
+      "signupUrl": "https://kiosapi.id/dashboard/keys",
+      "docsUrl": "https://kiosapi.id/dashboard/keys",
+      "keyHint": "API key",
+      "freeTier": "Shared daily free chat quota.",
+      "logo": "providers/kiosapi.png",
+      "tutorial": {
+        "en": [
+          "Open https://kiosapi.id/dashboard/keys and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → KiosAPI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://kiosapi.id/dashboard/keys și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → KiosAPI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "apinex",
+      "name": "APINex",
+      "tier": "free",
+      "baseUrl": "https://api.apinex.bond/v1",
+      "signupUrl": "https://apinex.bond/keys",
+      "docsUrl": "https://apinex.bond/keys",
+      "keyHint": "API key",
+      "freeTier": "Shared daily free chat quota.",
+      "logo": "providers/apinex.png",
+      "tutorial": {
+        "en": [
+          "Open https://apinex.bond/keys and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → APINex → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://apinex.bond/keys și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → APINex → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "onomeo",
+      "name": "onomeo",
+      "tier": "free",
+      "baseUrl": "https://onomeo.com/v1",
+      "signupUrl": "https://onomeo.com/dashboard",
+      "docsUrl": "https://onomeo.com/dashboard",
+      "keyHint": "API key",
+      "freeTier": "About 30 free calls every 5 hours (shared).",
+      "logo": "providers/onomeo.png",
+      "tutorial": {
+        "en": [
+          "Open https://onomeo.com/dashboard and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → onomeo → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://onomeo.com/dashboard și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → onomeo → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "iteracompute",
+      "name": "IteraCompute",
+      "tier": "free",
+      "baseUrl": "https://api.iteracompute.com/v1",
+      "signupUrl": "https://iteracompute.com/free/",
+      "docsUrl": "https://iteracompute.com/free/",
+      "keyHint": "API key",
+      "freeTier": "Around 30M free tokens per month (shared allowance).",
+      "logo": "providers/iteracompute.png",
+      "tutorial": {
+        "en": [
+          "Open https://iteracompute.com/free/ and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → IteraCompute → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://iteracompute.com/free/ și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → IteraCompute → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "typhoon",
+      "name": "Typhoon",
+      "tier": "free",
+      "baseUrl": "https://api.opentyphoon.ai/v1",
+      "signupUrl": "https://playground.opentyphoon.ai",
+      "docsUrl": "https://playground.opentyphoon.ai",
+      "keyHint": "API key",
+      "freeTier": "Free research API (Thai/English models).",
+      "logo": "providers/typhoon.png",
+      "tutorial": {
+        "en": [
+          "Open https://playground.opentyphoon.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Typhoon → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://playground.opentyphoon.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Typhoon → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "plugsky",
+      "name": "Plugsky",
+      "tier": "free",
+      "baseUrl": "https://plugsky.com/v1",
+      "signupUrl": "https://plugsky.com/dashboard",
+      "docsUrl": "https://plugsky.com/dashboard",
+      "keyHint": "API key",
+      "freeTier": "Free chat model aliases.",
+      "logo": "providers/plugsky.png",
+      "tutorial": {
+        "en": [
+          "Open https://plugsky.com/dashboard and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Plugsky → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://plugsky.com/dashboard și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Plugsky → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "inferbase",
+      "name": "Inferbase",
+      "tier": "free",
+      "baseUrl": "https://api.inferbase.ai/v1",
+      "signupUrl": "https://inferbase.ai",
+      "docsUrl": "https://inferbase.ai",
+      "keyHint": "API key",
+      "freeTier": "Shared monthly and daily free allowance.",
+      "logo": "providers/inferbase.png",
+      "tutorial": {
+        "en": [
+          "Open https://inferbase.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Inferbase → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://inferbase.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Inferbase → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "simplellm",
+      "name": "SimpleLLM",
+      "tier": "free",
+      "baseUrl": "https://api.simplellm.eu/v1",
+      "signupUrl": "https://app.simplellm.eu",
+      "docsUrl": "https://app.simplellm.eu",
+      "keyHint": "API key",
+      "freeTier": "Shared hourly and daily free quota (EU-hosted).",
+      "logo": "providers/simplellm.png",
+      "tutorial": {
+        "en": [
+          "Open https://app.simplellm.eu and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → SimpleLLM → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://app.simplellm.eu și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → SimpleLLM → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "electronhub",
+      "name": "ElectronHub",
+      "tier": "free",
+      "baseUrl": "https://api.electronhub.ai/v1",
+      "signupUrl": "https://app.electronhub.ai",
+      "docsUrl": "https://app.electronhub.ai",
+      "keyHint": "API key",
+      "freeTier": "Shared weekly free credits.",
+      "logo": "providers/electronhub.png",
+      "tutorial": {
+        "en": [
+          "Open https://app.electronhub.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → ElectronHub → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://app.electronhub.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → ElectronHub → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "experiential",
+      "name": "Experiential Labs",
+      "tier": "free",
+      "baseUrl": "https://api.experientiallabs.ai/v1",
+      "signupUrl": "https://platform.experientiallabs.ai",
+      "docsUrl": "https://platform.experientiallabs.ai",
+      "keyHint": "API key",
+      "freeTier": "Shared monthly free credits.",
+      "logo": "providers/experiential.png",
+      "tutorial": {
+        "en": [
+          "Open https://platform.experientiallabs.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Experiential Labs → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://platform.experientiallabs.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Experiential Labs → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "router9",
+      "name": "Router9",
+      "tier": "free",
+      "baseUrl": "https://api.router9.com/v1",
+      "signupUrl": "https://www.router9.com",
+      "docsUrl": "https://www.router9.com",
+      "keyHint": "API key",
+      "freeTier": "Shared monthly free credits.",
+      "logo": "providers/router9.png",
+      "tutorial": {
+        "en": [
+          "Open https://www.router9.com and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Router9 → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://www.router9.com și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Router9 → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "septor",
+      "name": "Septor Labs",
+      "tier": "free",
+      "baseUrl": "https://api.septorlabs.com/v1",
+      "signupUrl": "https://septorlabs.com/dashboard",
+      "docsUrl": "https://septorlabs.com/dashboard",
+      "keyHint": "API key",
+      "freeTier": "Daily free-model quota.",
+      "logo": "providers/septor.png",
+      "tutorial": {
+        "en": [
+          "Open https://septorlabs.com/dashboard and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Septor Labs → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://septorlabs.com/dashboard și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Septor Labs → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "clod",
+      "name": "CLōD",
+      "tier": "free",
+      "baseUrl": "https://api.clod.io/v1",
+      "signupUrl": "https://app.clod.io",
+      "docsUrl": "https://app.clod.io",
+      "keyHint": "API key",
+      "freeTier": "Shared daily free requests.",
+      "logo": "providers/clod.png",
+      "tutorial": {
+        "en": [
+          "Open https://app.clod.io and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → CLōD → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://app.clod.io și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → CLōD → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "blaze",
+      "name": "BlazeAPI",
+      "tier": "free",
+      "baseUrl": "https://api.blazeapi.org/paid/v1",
+      "signupUrl": "https://blazeapi.org/dashboard",
+      "docsUrl": "https://blazeapi.org/dashboard",
+      "keyHint": "API key",
+      "freeTier": "Daily free tokens after Discord verification.",
+      "logo": "providers/blaze.png",
+      "tutorial": {
+        "en": [
+          "Open https://blazeapi.org/dashboard — Create an account and verify it through Discord",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → BlazeAPI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://blazeapi.org/dashboard — Creează un cont și verifică-l prin Discord",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → BlazeAPI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "lucidity",
+      "name": "Lucidity Composite",
+      "tier": "free",
+      "baseUrl": "https://composite.lucidity.sh/v1",
+      "signupUrl": "https://composite.lucidity.sh",
+      "docsUrl": "https://composite.lucidity.sh",
+      "keyHint": "API key",
+      "freeTier": "Daily free-model requests.",
+      "logo": "providers/lucidity.png",
+      "tutorial": {
+        "en": [
+          "Open https://composite.lucidity.sh and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Lucidity Composite → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://composite.lucidity.sh și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Lucidity Composite → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "airforce",
+      "name": "Api.Airforce",
+      "tier": "free",
+      "baseUrl": "https://api.airforce/v1",
+      "signupUrl": "https://api.airforce",
+      "docsUrl": "https://api.airforce",
+      "keyHint": "API key",
+      "freeTier": "Daily free requests, about 1 per minute.",
+      "logo": "providers/airforce.png",
+      "tutorial": {
+        "en": [
+          "Open https://api.airforce and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Api.Airforce → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://api.airforce și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Api.Airforce → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "dreamprompting",
+      "name": "DreamPrompting",
+      "tier": "free",
+      "baseUrl": "https://dreamprompting.com/api/v1",
+      "signupUrl": "https://dreamprompting.com",
+      "docsUrl": "https://dreamprompting.com",
+      "keyHint": "API key",
+      "freeTier": "Rolling 24-hour free token and request budget.",
+      "logo": "providers/dreamprompting.png",
+      "tutorial": {
+        "en": [
+          "Open https://dreamprompting.com and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → DreamPrompting → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://dreamprompting.com și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → DreamPrompting → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "waterfall",
+      "name": "Waterfall",
+      "tier": "free",
+      "baseUrl": "https://api.getwaterfall.org/v1",
+      "signupUrl": "https://getwaterfall.org",
+      "docsUrl": "https://getwaterfall.org",
+      "keyHint": "API key",
+      "freeTier": "Community-run free models.",
+      "logo": "providers/waterfall.png",
+      "tutorial": {
+        "en": [
+          "Open https://getwaterfall.org and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Waterfall → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://getwaterfall.org și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Waterfall → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "logfare",
+      "name": "Logfare",
+      "tier": "free",
+      "baseUrl": "https://logfare.ai/v1",
+      "signupUrl": "https://logfare.ai",
+      "docsUrl": "https://logfare.ai",
+      "keyHint": "API key",
+      "freeTier": "Fair-use free models.",
+      "logo": "providers/logfare.png",
+      "tutorial": {
+        "en": [
+          "Open https://logfare.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Logfare → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://logfare.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Logfare → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "bai",
+      "name": "B.AI",
+      "tier": "free",
+      "baseUrl": "https://api.b.ai/v1",
+      "signupUrl": "https://b.ai",
+      "docsUrl": "https://b.ai",
+      "keyHint": "API key",
+      "freeTier": "Promotional free model(s).",
+      "logo": "providers/bai.png",
+      "tutorial": {
+        "en": [
+          "Open https://b.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → B.AI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://b.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → B.AI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "radeon",
+      "name": "AMD Radeon Cloud",
+      "tier": "free",
+      "baseUrl": "https://developer.amd.com.cn/radeon/api/v1",
+      "signupUrl": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "docsUrl": "https://developer.amd.com.cn/radeon/tokenfactory",
+      "keyHint": "API key",
+      "freeTier": "Free shared models on AMD GPUs.",
+      "logo": "providers/radeon.png",
+      "tutorial": {
+        "en": [
+          "Open https://developer.amd.com.cn/radeon/tokenfactory and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → AMD Radeon Cloud → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://developer.amd.com.cn/radeon/tokenfactory și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → AMD Radeon Cloud → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "agnes",
+      "name": "Agnes AI",
+      "tier": "free",
+      "baseUrl": "https://apihub.agnes-ai.com/v1",
+      "signupUrl": "https://platform.agnes-ai.com",
+      "docsUrl": "https://platform.agnes-ai.com",
+      "keyHint": "API key",
+      "freeTier": "Free key; in-house models currently served at no cost.",
+      "logo": "providers/agnes.png",
+      "tutorial": {
+        "en": [
+          "Open https://platform.agnes-ai.com and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Agnes AI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://platform.agnes-ai.com și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Agnes AI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "reka",
+      "name": "Reka",
+      "tier": "free",
+      "baseUrl": "https://api.reka.ai/v1",
+      "signupUrl": "https://platform.reka.ai",
+      "docsUrl": "https://platform.reka.ai",
+      "keyHint": "API key",
+      "freeTier": "Free credits on signup.",
+      "logo": "providers/reka.png",
+      "tutorial": {
+        "en": [
+          "Open https://platform.reka.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Reka → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://platform.reka.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Reka → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "routeway",
+      "name": "Routeway",
+      "tier": "free",
+      "baseUrl": "https://api.routeway.ai/v1",
+      "signupUrl": "https://routeway.ai",
+      "docsUrl": "https://routeway.ai",
+      "keyHint": "API key",
+      "freeTier": "Free key with free models.",
+      "logo": "providers/routeway.png",
+      "tutorial": {
+        "en": [
+          "Open https://routeway.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Routeway → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://routeway.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Routeway → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "bazaarlink",
+      "name": "BazaarLink",
+      "tier": "free",
+      "baseUrl": "https://bazaarlink.ai/api/v1",
+      "signupUrl": "https://bazaarlink.ai",
+      "docsUrl": "https://bazaarlink.ai",
+      "keyHint": "API key",
+      "freeTier": "Free key with free models.",
+      "logo": "providers/bazaarlink.png",
+      "tutorial": {
+        "en": [
+          "Open https://bazaarlink.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → BazaarLink → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://bazaarlink.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → BazaarLink → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "ainative",
+      "name": "AINative Studio",
+      "tier": "free",
+      "baseUrl": "https://api.ainative.studio/api/v1",
+      "signupUrl": "https://ainative.studio",
+      "docsUrl": "https://ainative.studio",
+      "keyHint": "API key",
+      "freeTier": "Free key with free models.",
+      "logo": "providers/ainative.png",
+      "tutorial": {
+        "en": [
+          "Open https://ainative.studio and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → AINative Studio → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://ainative.studio și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → AINative Studio → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "aion",
+      "name": "Aion Labs",
+      "tier": "free",
+      "baseUrl": "https://api.aionlabs.ai/v1",
+      "signupUrl": "https://www.aionlabs.ai",
+      "docsUrl": "https://www.aionlabs.ai",
+      "keyHint": "API key",
+      "freeTier": "Free key with free models.",
+      "logo": "providers/aion.png",
+      "tutorial": {
+        "en": [
+          "Open https://www.aionlabs.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Aion Labs → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://www.aionlabs.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Aion Labs → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "requesty",
+      "name": "Requesty",
+      "tier": "free",
+      "baseUrl": "https://router.requesty.ai/v1",
+      "signupUrl": "https://www.requesty.ai",
+      "docsUrl": "https://www.requesty.ai",
+      "keyHint": "API key",
+      "freeTier": "Free key; router with free models.",
+      "logo": "providers/requesty.png",
+      "tutorial": {
+        "en": [
+          "Open https://www.requesty.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Requesty → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://www.requesty.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Requesty → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "navy",
+      "name": "NavyAI",
+      "tier": "free",
+      "baseUrl": "https://api.navy/v1",
+      "signupUrl": "https://api.navy",
+      "docsUrl": "https://api.navy",
+      "keyHint": "API key",
+      "freeTier": "Free key with a daily free allowance.",
+      "logo": "providers/navy.png",
+      "tutorial": {
+        "en": [
+          "Open https://api.navy and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → NavyAI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://api.navy și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → NavyAI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "nara",
+      "name": "NaraRouter",
+      "tier": "free",
+      "baseUrl": "https://router.bynara.id/v1",
+      "signupUrl": "https://router.bynara.id",
+      "docsUrl": "https://router.bynara.id",
+      "keyHint": "API key",
+      "freeTier": "Free key with free models.",
+      "logo": "providers/nara.png",
+      "tutorial": {
+        "en": [
+          "Open https://router.bynara.id and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → NaraRouter → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://router.bynara.id și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → NaraRouter → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "sealion",
+      "name": "SEA-LION",
+      "tier": "free",
+      "baseUrl": "https://api.sea-lion.ai/v1",
+      "signupUrl": "https://sea-lion.ai",
+      "docsUrl": "https://sea-lion.ai",
+      "keyHint": "API key",
+      "freeTier": "Free key; Southeast-Asian language models.",
+      "logo": "providers/sealion.png",
+      "tutorial": {
+        "en": [
+          "Open https://sea-lion.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → SEA-LION → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://sea-lion.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → SEA-LION → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "orcarouter",
+      "name": "OrcaRouter",
+      "tier": "free",
+      "baseUrl": "https://api.orcarouter.ai/v1",
+      "signupUrl": "https://www.orcarouter.ai",
+      "docsUrl": "https://www.orcarouter.ai",
+      "keyHint": "API key",
+      "freeTier": "Free key with free models.",
+      "logo": "providers/orcarouter.png",
+      "tutorial": {
+        "en": [
+          "Open https://www.orcarouter.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → OrcaRouter → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://www.orcarouter.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → OrcaRouter → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "unorouter",
+      "name": "UnoRouter",
+      "tier": "free",
+      "baseUrl": "https://api.unorouter.com/v1",
+      "signupUrl": "https://unorouter.com",
+      "docsUrl": "https://unorouter.com",
+      "keyHint": "API key",
+      "freeTier": "Free key with free models.",
+      "logo": "providers/unorouter.png",
+      "tutorial": {
+        "en": [
+          "Open https://unorouter.com and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → UnoRouter → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://unorouter.com și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → UnoRouter → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "xkiro",
+      "name": "xKiro",
+      "tier": "free",
+      "baseUrl": "https://api.xkiro.com/v1",
+      "signupUrl": "https://xkiro.com",
+      "docsUrl": "https://xkiro.com",
+      "keyHint": "API key",
+      "freeTier": "Free key with free models.",
+      "logo": "providers/xkiro.png",
+      "tutorial": {
+        "en": [
+          "Open https://xkiro.com and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → xKiro → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://xkiro.com și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → xKiro → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "anyapi",
+      "name": "AnyAPI",
+      "tier": "free",
+      "baseUrl": "https://api.anyapi.ai/v1",
+      "signupUrl": "https://anyapi.ai",
+      "docsUrl": "https://anyapi.ai",
+      "keyHint": "API key",
+      "freeTier": "Advertises 100k free tokens/day on basic models.",
+      "logo": "providers/anyapi.png",
+      "tutorial": {
+        "en": [
+          "Open https://anyapi.ai and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → AnyAPI → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://anyapi.ai și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → AnyAPI → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "longcat",
+      "name": "LongCat",
+      "tier": "free",
+      "baseUrl": "https://api.longcat.chat/openai/v1",
+      "signupUrl": "https://longcat.chat/platform",
+      "docsUrl": "https://longcat.chat/platform",
+      "keyHint": "API key",
+      "freeTier": "Free daily allowance; email signup works outside China.",
+      "logo": "providers/longcat.png",
+      "tutorial": {
+        "en": [
+          "Open https://longcat.chat/platform and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → LongCat → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://longcat.chat/platform și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → LongCat → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "modelscope",
+      "name": "ModelScope",
+      "tier": "free",
+      "baseUrl": "https://api-inference.modelscope.cn/v1",
+      "signupUrl": "https://modelscope.cn/my/myaccesstoken",
+      "docsUrl": "https://modelscope.cn/my/myaccesstoken",
+      "keyHint": "API key",
+      "freeTier": "Free daily calls on Qwen, DeepSeek and GLM.",
+      "region": "cn",
+      "logo": "providers/modelscope.png",
+      "tutorial": {
+        "en": [
+          "Open https://modelscope.cn/my/myaccesstoken and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → ModelScope → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://modelscope.cn/my/myaccesstoken și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → ModelScope → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Needs a mainland-China account with real-name verification.",
+        "ro": "Necesită un cont din China continentală cu verificare de identitate."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "qianfan",
+      "name": "Baidu Qianfan",
+      "tier": "free",
+      "baseUrl": "https://qianfan.baidubce.com/v2",
+      "signupUrl": "https://console.bce.baidu.com/qianfan/overview",
+      "docsUrl": "https://console.bce.baidu.com/qianfan/overview",
+      "keyHint": "API key",
+      "freeTier": "Free ERNIE models.",
+      "region": "cn",
+      "logo": "providers/qianfan.png",
+      "tutorial": {
+        "en": [
+          "Open https://console.bce.baidu.com/qianfan/overview and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Baidu Qianfan → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://console.bce.baidu.com/qianfan/overview și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Baidu Qianfan → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Needs a mainland-China account with real-name verification.",
+        "ro": "Necesită un cont din China continentală cu verificare de identitate."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "volcengine",
+      "name": "Volcengine Ark",
+      "tier": "free",
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/v3",
+      "signupUrl": "https://console.volcengine.com/ark",
+      "docsUrl": "https://console.volcengine.com/ark",
+      "keyHint": "API key",
+      "freeTier": "Free daily tokens on Doubao models.",
+      "region": "cn",
+      "logo": "providers/volcengine.png",
+      "tutorial": {
+        "en": [
+          "Open https://console.volcengine.com/ark and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → Volcengine Ark → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://console.volcengine.com/ark și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → Volcengine Ark → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Needs a mainland-China account with real-name verification.",
+        "ro": "Necesită un cont din China continentală cu verificare de identitate."
+      }
+    },
+    {
+      "kind": "openai",
+      "auth": "bearer",
+      "keyless": false,
+      "discovery": {
+        "enabled": true,
+        "filter": "priced-free"
+      },
+      "id": "xfyun",
+      "name": "iFlytek Spark",
+      "tier": "free",
+      "baseUrl": "https://spark-api-open.xf-yun.com/v1",
+      "signupUrl": "https://console.xfyun.cn",
+      "docsUrl": "https://console.xfyun.cn",
+      "keyHint": "API key",
+      "freeTier": "Spark Lite is free.",
+      "region": "cn",
+      "logo": "providers/xfyun.png",
+      "tutorial": {
+        "en": [
+          "Open https://console.xfyun.cn and create a free account",
+          "Create a new API key and copy it (it is usually shown only once)",
+          "In MocaLLM open Providers → Free → iFlytek Spark → Connect, paste the key and press Connect",
+          "MocaLLM tests the key and finds the models; you can add several keys to get more free capacity"
+        ],
+        "ro": [
+          "Deschide https://console.xfyun.cn și creează-ți un cont gratuit",
+          "Creează o cheie API nouă și copiaz-o (de obicei se afișează o singură dată)",
+          "În MocaLLM deschide Furnizori → Gratuite → iFlytek Spark → Conectează, lipește cheia și apasă Conectează",
+          "MocaLLM testează cheia și găsește modelele; poți adăuga mai multe chei ca să ai mai multă capacitate gratuită"
+        ]
+      },
+      "notes": {
+        "en": "Needs a mainland-China account with real-name verification.",
+        "ro": "Necesită un cont din China continentală cu verificare de identitate."
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "gemini-3.5-flash",
+      "provider": "google",
+      "upstream": "gemini-3.5-flash",
+      "name": "Gemini 3.5 Flash",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "limits": {
+        "rpm": 10,
+        "rpd": 20
+      },
+      "scores": {
+        "intelligence": 86,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemini-3-flash",
+      "provider": "google",
+      "upstream": "gemini-3-flash-preview",
+      "name": "Gemini 3 Flash",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "limits": {
+        "rpm": 10,
+        "rpd": 20
+      },
+      "scores": {
+        "intelligence": 82,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "provider": "google",
+      "upstream": "gemini-3.1-flash-lite-preview",
+      "name": "Gemini 3.1 Flash-Lite",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "limits": {
+        "rpm": 15,
+        "rpd": 20
+      },
+      "scores": {
+        "intelligence": 70,
+        "speed": 85
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "provider": "google",
+      "upstream": "gemini-2.5-flash",
+      "name": "Gemini 2.5 Flash",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "limits": {
+        "rpm": 10,
+        "rpd": 20
+      },
+      "scores": {
+        "intelligence": 76,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "provider": "google",
+      "upstream": "gemini-2.5-flash-lite",
+      "name": "Gemini 2.5 Flash-Lite",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "limits": {
+        "rpm": 15,
+        "rpd": 1000
+      },
+      "scores": {
+        "intelligence": 64,
+        "speed": 88
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemma-4-31b",
+      "provider": "google",
+      "upstream": "gemma-4-31b-it",
+      "name": "Gemma 4 31B",
+      "type": "chat",
+      "context": 32768,
+      "free": true,
+      "limits": {
+        "rpm": 15,
+        "rpd": 1000
+      },
+      "scores": {
+        "intelligence": 66,
+        "speed": 65
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemma-4-26b-a4b",
+      "provider": "google",
+      "upstream": "gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "type": "chat",
+      "context": 32768,
+      "free": true,
+      "limits": {
+        "rpm": 15,
+        "rpd": 1000
+      },
+      "scores": {
+        "intelligence": 62,
+        "speed": 72
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "provider": "groq",
+      "upstream": "openai/gpt-oss-120b",
+      "name": "GPT-OSS 120B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 1000,
+        "tpm": 8000,
+        "tpd": 200000
+      },
+      "scores": {
+        "intelligence": 78,
+        "speed": 95
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gpt-oss-20b",
+      "provider": "groq",
+      "upstream": "openai/gpt-oss-20b",
+      "name": "GPT-OSS 20B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 1000,
+        "tpm": 8000,
+        "tpd": 200000
+      },
+      "scores": {
+        "intelligence": 62,
+        "speed": 97
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "llama-3.3-70b",
+      "provider": "groq",
+      "upstream": "llama-3.3-70b-versatile",
+      "name": "Llama 3.3 70B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 1000,
+        "tpm": 12000,
+        "tpd": 100000
+      },
+      "scores": {
+        "intelligence": 66,
+        "speed": 92
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "llama-4-scout-17b-16e",
+      "provider": "groq",
+      "upstream": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "name": "Llama 4 Scout",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 1000,
+        "tpm": 30000,
+        "tpd": 500000
+      },
+      "scores": {
+        "intelligence": 64,
+        "speed": 94
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "qwen3-32b",
+      "provider": "groq",
+      "upstream": "qwen/qwen3-32b",
+      "name": "Qwen3 32B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "rpd": 1000,
+        "tpm": 6000,
+        "tpd": 500000
+      },
+      "scores": {
+        "intelligence": 68,
+        "speed": 93
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "kimi-k2-instruct-0905",
+      "provider": "groq",
+      "upstream": "moonshotai/kimi-k2-instruct-0905",
+      "name": "Kimi K2",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "rpd": 1000,
+        "tpm": 10000,
+        "tpd": 300000
+      },
+      "scores": {
+        "intelligence": 80,
+        "speed": 90
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "llama-3.1-8b",
+      "provider": "groq",
+      "upstream": "llama-3.1-8b-instant",
+      "name": "Llama 3.1 8B Instant",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 14400,
+        "tpm": 6000,
+        "tpd": 500000
+      },
+      "scores": {
+        "intelligence": 42,
+        "speed": 99
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "compound",
+      "provider": "groq",
+      "upstream": "groq/compound",
+      "name": "Groq Compound (web search)",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 250,
+        "tpm": 70000
+      },
+      "scores": {
+        "intelligence": 74,
+        "speed": 85
+      },
+      "caps": {
+        "tools": false,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "provider": "cerebras",
+      "upstream": "gpt-oss-120b",
+      "name": "GPT-OSS 120B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 14400,
+        "tpm": 64000,
+        "tpd": 1000000
+      },
+      "scores": {
+        "intelligence": 78,
+        "speed": 99
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "qwen-3-235b-a22b-instruct-2507",
+      "provider": "cerebras",
+      "upstream": "qwen-3-235b-a22b-instruct-2507",
+      "name": "Qwen3 235B Instruct",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 14400,
+        "tpm": 60000,
+        "tpd": 1000000
+      },
+      "scores": {
+        "intelligence": 80,
+        "speed": 97
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "zai-glm-4.7",
+      "provider": "cerebras",
+      "upstream": "zai-glm-4.7",
+      "name": "GLM-4.7",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 10,
+        "rpd": 100,
+        "tpm": 60000,
+        "tpd": 1000000
+      },
+      "scores": {
+        "intelligence": 84,
+        "speed": 96
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "llama-3.1-8b",
+      "provider": "cerebras",
+      "upstream": "llama3.1-8b",
+      "name": "Llama 3.1 8B",
+      "type": "chat",
+      "context": 32768,
+      "free": true,
+      "limits": {
+        "rpm": 30,
+        "rpd": 14400,
+        "tpm": 60000,
+        "tpd": 1000000
+      },
+      "scores": {
+        "intelligence": 42,
+        "speed": 99
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "mistral-large",
+      "provider": "mistral",
+      "upstream": "mistral-large-latest",
+      "name": "Mistral Large 3",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "tpm": 500000
+      },
+      "scores": {
+        "intelligence": 80,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "mistral-medium",
+      "provider": "mistral",
+      "upstream": "mistral-medium-latest",
+      "name": "Mistral Medium 3.5",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "tpm": 500000
+      },
+      "scores": {
+        "intelligence": 76,
+        "speed": 65
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "mistral-small",
+      "provider": "mistral",
+      "upstream": "mistral-small-latest",
+      "name": "Mistral Small 4",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "tpm": 500000
+      },
+      "scores": {
+        "intelligence": 68,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "magistral-medium",
+      "provider": "mistral",
+      "upstream": "magistral-medium-latest",
+      "name": "Magistral Medium",
+      "type": "chat",
+      "context": 40000,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "tpm": 500000
+      },
+      "scores": {
+        "intelligence": 78,
+        "speed": 50
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "codestral",
+      "provider": "mistral",
+      "upstream": "codestral-latest",
+      "name": "Codestral",
+      "type": "chat",
+      "context": 256000,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "tpm": 500000
+      },
+      "scores": {
+        "intelligence": 70,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "devstral",
+      "provider": "mistral",
+      "upstream": "devstral-latest",
+      "name": "Devstral",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "tpm": 500000
+      },
+      "scores": {
+        "intelligence": 74,
+        "speed": 65
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "ministral-8b",
+      "provider": "mistral",
+      "upstream": "ministral-8b-latest",
+      "name": "Ministral 8B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "limits": {
+        "rpm": 60,
+        "tpm": 500000
+      },
+      "scores": {
+        "intelligence": 48,
+        "speed": 90
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "deepseek-v4-pro",
+      "provider": "nvidia",
+      "upstream": "deepseek-ai/deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 92,
+        "speed": 40
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "provider": "nvidia",
+      "upstream": "deepseek-ai/deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 86,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "kimi-k2.6",
+      "provider": "nvidia",
+      "upstream": "moonshotai/kimi-k2.6",
+      "name": "Kimi K2.6",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 90,
+        "speed": 45
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "qwen3-coder-480b-a35b",
+      "provider": "nvidia",
+      "upstream": "qwen/qwen3-coder-480b-a35b-instruct",
+      "name": "Qwen3-Coder 480B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 88,
+        "speed": 50
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "glm-5.1",
+      "provider": "nvidia",
+      "upstream": "z-ai/glm-5.1",
+      "name": "GLM-5.1",
+      "type": "chat",
+      "context": 200000,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 88,
+        "speed": 35
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "minimax-m2.7",
+      "provider": "nvidia",
+      "upstream": "minimaxai/minimax-m2.7",
+      "name": "MiniMax M2.7",
+      "type": "chat",
+      "context": 196608,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 86,
+        "speed": 45
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "mistral-large-3-675b-instruct-2512",
+      "provider": "nvidia",
+      "upstream": "mistralai/mistral-large-3-675b-instruct-2512",
+      "name": "Mistral Large 3 675B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 84,
+        "speed": 40
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "nemotron-3-super-120b-a12b",
+      "provider": "nvidia",
+      "upstream": "nvidia/nemotron-3-super-120b-a12b",
+      "name": "Nemotron 3 Super 120B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 80,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "llama-3.3-70b",
+      "provider": "nvidia",
+      "upstream": "meta/llama-3.3-70b-instruct",
+      "name": "Llama 3.3 70B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 66,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemma-4-31b",
+      "provider": "nvidia",
+      "upstream": "google/gemma-4-31b-it",
+      "name": "Gemma 4 31B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "limits": {
+        "rpm": 40
+      },
+      "scores": {
+        "intelligence": 66,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "kimi-k2.6",
+      "provider": "cloudflare",
+      "upstream": "@cf/moonshotai/kimi-k2.6",
+      "name": "Kimi K2.6",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 90,
+        "speed": 45
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "provider": "cloudflare",
+      "upstream": "@cf/openai/gpt-oss-120b",
+      "name": "GPT-OSS 120B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 78,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "glm-4.7-flash",
+      "provider": "cloudflare",
+      "upstream": "@cf/zai-org/glm-4.7-flash",
+      "name": "GLM-4.7 Flash",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 74,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "nemotron-3-120b-a12b",
+      "provider": "cloudflare",
+      "upstream": "@cf/nvidia/nemotron-3-120b-a12b",
+      "name": "Nemotron 3 120B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 80,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "llama-4-scout-17b-16e",
+      "provider": "cloudflare",
+      "upstream": "@cf/meta/llama-4-scout-17b-16e-instruct",
+      "name": "Llama 4 Scout",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 64,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "gemma-4-26b-a4b",
+      "provider": "cloudflare",
+      "upstream": "@cf/google/gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 62,
+        "speed": 65
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "qwen3-30b-a3b",
+      "provider": "cloudflare",
+      "upstream": "@cf/qwen/qwen3-30b-a3b-fp8",
+      "name": "Qwen3 30B A3B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 66,
+        "speed": 65
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "deepseek-v3.2",
+      "provider": "sambanova",
+      "upstream": "DeepSeek-V3.2",
+      "name": "DeepSeek V3.2",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 20,
+        "tpd": 200000
+      },
+      "scores": {
+        "intelligence": 86,
+        "speed": 85
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "deepseek-v3.1",
+      "provider": "sambanova",
+      "upstream": "DeepSeek-V3.1",
+      "name": "DeepSeek V3.1",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 20,
+        "tpd": 200000
+      },
+      "scores": {
+        "intelligence": 84,
+        "speed": 85
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "provider": "sambanova",
+      "upstream": "gpt-oss-120b",
+      "name": "GPT-OSS 120B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 20,
+        "tpd": 200000
+      },
+      "scores": {
+        "intelligence": 78,
+        "speed": 88
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "llama-3.3-70b",
+      "provider": "sambanova",
+      "upstream": "Meta-Llama-3.3-70B-Instruct",
+      "name": "Llama 3.3 70B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 20,
+        "tpd": 200000
+      },
+      "scores": {
+        "intelligence": 66,
+        "speed": 88
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "command-a-03-2025",
+      "provider": "cohere",
+      "upstream": "command-a-03-2025",
+      "name": "Command A",
+      "type": "chat",
+      "context": 256000,
+      "free": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 33
+      },
+      "scores": {
+        "intelligence": 74,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "command-a-reasoning-08-2025",
+      "provider": "cohere",
+      "upstream": "command-a-reasoning-08-2025",
+      "name": "Command A Reasoning",
+      "type": "chat",
+      "context": 256000,
+      "free": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 33
+      },
+      "scores": {
+        "intelligence": 78,
+        "speed": 45
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "command-r-08-2024",
+      "provider": "cohere",
+      "upstream": "command-r-08-2024",
+      "name": "Command R",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 33
+      },
+      "scores": {
+        "intelligence": 58,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "glm-4.7-flash",
+      "provider": "zhipu",
+      "upstream": "glm-4.7-flash",
+      "name": "GLM-4.7 Flash",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "tpd": 1000000
+      },
+      "scores": {
+        "intelligence": 74,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "glm-4.6v-flash",
+      "provider": "zhipu",
+      "upstream": "glm-4.6v-flash",
+      "name": "GLM-4.6V Flash",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "tpd": 1000000
+      },
+      "scores": {
+        "intelligence": 66,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": false
+      }
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "provider": "huggingface",
+      "upstream": "deepseek-ai/DeepSeek-V4-Flash",
+      "name": "DeepSeek V4 Flash",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 86,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "kimi-k2.6",
+      "provider": "huggingface",
+      "upstream": "moonshotai/Kimi-K2.6",
+      "name": "Kimi K2.6",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 90,
+        "speed": 50
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "qwen3-coder-next",
+      "provider": "huggingface",
+      "upstream": "Qwen/Qwen3-Coder-Next",
+      "name": "Qwen3-Coder Next",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 84,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "provider": "ollama-cloud",
+      "upstream": "gpt-oss:120b",
+      "name": "GPT-OSS 120B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 78,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "qwen3-coder-480b",
+      "provider": "ollama-cloud",
+      "upstream": "qwen3-coder:480b",
+      "name": "Qwen3-Coder 480B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 88,
+        "speed": 45
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "glm-4.7",
+      "provider": "ollama-cloud",
+      "upstream": "glm-4.7",
+      "name": "GLM-4.7",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 84,
+        "speed": 45
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "devstral-2-123b",
+      "provider": "ollama-cloud",
+      "upstream": "devstral-2:123b",
+      "name": "Devstral 2 123B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 80,
+        "speed": 50
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemma4-31b",
+      "provider": "ollama-cloud",
+      "upstream": "gemma4:31b",
+      "name": "Gemma 4 31B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 66,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "qwen3-8b",
+      "provider": "siliconflow",
+      "upstream": "Qwen/Qwen3-8B",
+      "name": "Qwen3 8B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "limits": {
+        "rpm": 1000,
+        "tpm": 50000
+      },
+      "scores": {
+        "intelligence": 52,
+        "speed": 70
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "glm-4-9b-0414",
+      "provider": "siliconflow",
+      "upstream": "THUDM/GLM-4-9B-0414",
+      "name": "GLM-4 9B",
+      "type": "chat",
+      "context": 32768,
+      "free": true,
+      "limits": {
+        "rpm": 1000,
+        "tpm": 50000
+      },
+      "scores": {
+        "intelligence": 48,
+        "speed": 70
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "gpt-oss-20b",
+      "provider": "llm7",
+      "upstream": "gpt-oss:20b",
+      "name": "GPT-OSS 20B",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 62,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "codestral",
+      "provider": "llm7",
+      "upstream": "codestral-latest",
+      "name": "Codestral",
+      "type": "chat",
+      "context": 32000,
+      "free": true,
+      "scores": {
+        "intelligence": 66,
+        "speed": 60
+      },
+      "caps": {
+        "tools": false,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "mistral-small-24b-instruct-2501",
+      "provider": "llm7",
+      "upstream": "mistral-Small-24B-Instruct-2501",
+      "name": "Mistral Small 24B",
+      "type": "chat",
+      "context": 32000,
+      "free": true,
+      "scores": {
+        "intelligence": 58,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "gemini-cli",
+      "provider": "gemini-cli",
+      "upstream": "gemini-cli",
+      "name": "Gemini CLI (default model)",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "scores": {
+        "intelligence": 88,
+        "speed": 30
+      },
+      "caps": {
+        "tools": false,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "claude-code",
+      "provider": "claude-code",
+      "upstream": "claude-code",
+      "name": "Claude Code (default model)",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 95,
+        "speed": 25
+      },
+      "caps": {
+        "tools": false,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "claude-code-opus",
+      "provider": "claude-code",
+      "upstream": "claude-code:opus",
+      "name": "Claude Code · Opus",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 97,
+        "speed": 20
+      },
+      "caps": {
+        "tools": false,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "claude-code-sonnet",
+      "provider": "claude-code",
+      "upstream": "claude-code:sonnet",
+      "name": "Claude Code · Sonnet",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 94,
+        "speed": 30
+      },
+      "caps": {
+        "tools": false,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "claude-code-haiku",
+      "provider": "claude-code",
+      "upstream": "claude-code:haiku",
+      "name": "Claude Code · Haiku",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 82,
+        "speed": 45
+      },
+      "caps": {
+        "tools": false,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "codex-cli",
+      "provider": "codex-cli",
+      "upstream": "codex-cli",
+      "name": "Codex CLI (default model)",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 94,
+        "speed": 25
+      },
+      "caps": {
+        "tools": false,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gpt-5",
+      "provider": "openai",
+      "upstream": "gpt-5",
+      "name": "GPT-5",
+      "type": "chat",
+      "context": 400000,
+      "free": false,
+      "scores": {
+        "intelligence": 94,
+        "speed": 45
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gpt-5-mini",
+      "provider": "openai",
+      "upstream": "gpt-5-mini",
+      "name": "GPT-5 mini",
+      "type": "chat",
+      "context": 400000,
+      "free": false,
+      "scores": {
+        "intelligence": 84,
+        "speed": 65
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gpt-4.1",
+      "provider": "openai",
+      "upstream": "gpt-4.1",
+      "name": "GPT-4.1",
+      "type": "chat",
+      "context": 1047576,
+      "free": false,
+      "scores": {
+        "intelligence": 82,
+        "speed": 60
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "claude-opus-5-5",
+      "provider": "anthropic",
+      "upstream": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 98,
+        "speed": 35
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "provider": "anthropic",
+      "upstream": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 95,
+        "speed": 50
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "provider": "anthropic",
+      "upstream": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 84,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemini-3.1-pro",
+      "provider": "google-paid",
+      "upstream": "gemini-3.1-pro-preview",
+      "name": "Gemini 3.1 Pro",
+      "type": "chat",
+      "context": 1048576,
+      "free": false,
+      "scores": {
+        "intelligence": 95,
+        "speed": 40
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "provider": "google-paid",
+      "upstream": "gemini-3.5-flash",
+      "name": "Gemini 3.5 Flash",
+      "type": "chat",
+      "context": 1048576,
+      "free": false,
+      "scores": {
+        "intelligence": 86,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "grok-4",
+      "provider": "xai",
+      "upstream": "grok-4",
+      "name": "Grok 4",
+      "type": "chat",
+      "context": 256000,
+      "free": false,
+      "scores": {
+        "intelligence": 92,
+        "speed": 40
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "grok-code-fast-1",
+      "provider": "xai",
+      "upstream": "grok-code-fast-1",
+      "name": "Grok Code Fast",
+      "type": "chat",
+      "context": 256000,
+      "free": false,
+      "scores": {
+        "intelligence": 80,
+        "speed": 80
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "deepseek-chat",
+      "provider": "deepseek",
+      "upstream": "deepseek-chat",
+      "name": "DeepSeek Chat",
+      "type": "chat",
+      "context": 131072,
+      "free": false,
+      "scores": {
+        "intelligence": 86,
+        "speed": 50
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      }
+    },
+    {
+      "id": "deepseek-reasoner",
+      "provider": "deepseek",
+      "upstream": "deepseek-reasoner",
+      "name": "DeepSeek Reasoner",
+      "type": "chat",
+      "context": 131072,
+      "free": false,
+      "scores": {
+        "intelligence": 88,
+        "speed": 35
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "kimi-k2.6",
+      "provider": "moonshot",
+      "upstream": "kimi-k2.6",
+      "name": "Kimi K2.6",
+      "type": "chat",
+      "context": 262144,
+      "free": false,
+      "scores": {
+        "intelligence": 90,
+        "speed": 45
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      }
+    },
+    {
+      "id": "sonar-pro",
+      "provider": "perplexity",
+      "upstream": "sonar-pro",
+      "name": "Sonar Pro (web search)",
+      "type": "chat",
+      "context": 200000,
+      "free": false,
+      "scores": {
+        "intelligence": 82,
+        "speed": 50
+      },
+      "caps": {
+        "tools": false,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "sonar",
+      "provider": "perplexity",
+      "upstream": "sonar",
+      "name": "Sonar (web search)",
+      "type": "chat",
+      "context": 128000,
+      "free": false,
+      "scores": {
+        "intelligence": 70,
+        "speed": 65
+      },
+      "caps": {
+        "tools": false,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      }
+    },
+    {
+      "id": "gemini-embedding-001",
+      "provider": "google",
+      "upstream": "gemini-embedding-001",
+      "name": "Gemini Embedding",
+      "type": "embedding",
+      "context": 2048,
+      "free": true
+    },
+    {
+      "id": "mistral-embed",
+      "provider": "mistral",
+      "upstream": "mistral-embed",
+      "name": "Mistral Embed",
+      "type": "embedding",
+      "context": 8192,
+      "free": true
+    },
+    {
+      "id": "bge-m3",
+      "provider": "ovh",
+      "upstream": "bge-m3",
+      "name": "BGE-M3",
+      "type": "embedding",
+      "context": 8192,
+      "free": true
+    },
+    {
+      "id": "text-embedding-3-small",
+      "provider": "openai",
+      "upstream": "text-embedding-3-small",
+      "name": "OpenAI Embedding 3 Small",
+      "type": "embedding",
+      "context": 8191,
+      "free": false
+    },
+    {
+      "id": "north-mini-code",
+      "provider": "kilo",
+      "upstream": "cohere/north-mini-code:free",
+      "name": "Cohere: North Mini Code (free)",
+      "type": "chat",
+      "context": 256000,
+      "free": true,
+      "scores": {
+        "intelligence": 55,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "dots-3-note",
+      "provider": "kilo",
+      "upstream": "dots-studio/dots-3-note-preview:free",
+      "name": "Dots Studio: Dots3-Note Preview (free)",
+      "type": "chat",
+      "context": 512000,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "ling-3.1-flash-1019",
+      "provider": "kilo",
+      "upstream": "inclusionai/ling-3.1-flash-1019-free",
+      "name": "inclusionAI: Ling 3.1 Flash 1019 (free)",
+      "type": "chat",
+      "context": 1000000,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "lfm-2.5-2.6b",
+      "provider": "kilo",
+      "upstream": "liquid/lfm-2.5-2.6b:free",
+      "name": "LiquidAI: LFM2.5-2.6B (free)",
+      "type": "chat",
+      "context": 65536,
+      "free": true,
+      "scores": {
+        "intelligence": 45,
+        "speed": 85
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "provider": "kilo",
+      "upstream": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+      "type": "chat",
+      "context": 256000,
+      "free": true,
+      "scores": {
+        "intelligence": 55,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "nemotron-3-ultra-550b-a55b",
+      "provider": "kilo",
+      "upstream": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "NVIDIA: Nemotron 3 Ultra (free)",
+      "type": "chat",
+      "context": 1000000,
+      "free": true,
+      "scores": {
+        "intelligence": 82,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "nemotron-3.5-lightning",
+      "provider": "kilo",
+      "upstream": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "type": "chat",
+      "context": 1000000,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "nemotron-3.5-super-vl",
+      "provider": "kilo",
+      "upstream": "nvidia/nemotron-3.5-super-vl:free",
+      "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+      "type": "chat",
+      "context": 1000000,
+      "free": true,
+      "scores": {
+        "intelligence": 74,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "laguna-s-2.1",
+      "provider": "kilo",
+      "upstream": "poolside/laguna-s-2.1:free",
+      "name": "Poolside: Laguna S 2.1 (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "laguna-xs-2.1",
+      "provider": "kilo",
+      "upstream": "poolside/laguna-xs-2.1:free",
+      "name": "Poolside: Laguna XS 2.1 (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "flint-v1.0",
+      "provider": "kilo",
+      "upstream": "recursive/flint-v1.0:free",
+      "name": "Recursive: Flint (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "beam",
+      "provider": "kilo",
+      "upstream": "reflection/beam-free",
+      "name": "Reflection: Beam 1.0 (free)",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "xing4.0-29b-a4b",
+      "provider": "kilo",
+      "upstream": "xingchen-agi/xing4.0-29b-a4b:free",
+      "name": "XingChen: Xing4.0 29B A4B (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rph": 200
+      }
+    },
+    {
+      "id": "north-mini-code",
+      "provider": "openrouter",
+      "upstream": "cohere/north-mini-code:free",
+      "name": "Cohere: North Mini Code (free)",
+      "type": "chat",
+      "context": 256000,
+      "free": true,
+      "scores": {
+        "intelligence": 55,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "dots-3-note",
+      "provider": "openrouter",
+      "upstream": "dots-studio/dots-3-note-preview:free",
+      "name": "Dots Studio: Dots3-Note Preview (free)",
+      "type": "chat",
+      "context": 512000,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "gemma-4-26b-a4b",
+      "provider": "openrouter",
+      "upstream": "google/gemma-4-26b-a4b-it:free",
+      "name": "Google: Gemma 4 26B A4B  (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "gemma-4-31b",
+      "provider": "openrouter",
+      "upstream": "google/gemma-4-31b-it:free",
+      "name": "Google: Gemma 4 31B (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "lyria-3-clip",
+      "provider": "openrouter",
+      "upstream": "google/lyria-3-clip-preview",
+      "name": "Google: Lyria 3 Clip Preview",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": false,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "lyria-3-pro",
+      "provider": "openrouter",
+      "upstream": "google/lyria-3-pro-preview",
+      "name": "Google: Lyria 3 Pro Preview",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "scores": {
+        "intelligence": 82,
+        "speed": 55
+      },
+      "caps": {
+        "tools": false,
+        "vision": true,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "lfm-2.5-2.6b",
+      "provider": "openrouter",
+      "upstream": "liquid/lfm-2.5-2.6b:free",
+      "name": "LiquidAI: LFM2.5-2.6B (free)",
+      "type": "chat",
+      "context": 65536,
+      "free": true,
+      "scores": {
+        "intelligence": 45,
+        "speed": 85
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "nemotron-3-nano-omni-30b-a3b-reasoning",
+      "provider": "openrouter",
+      "upstream": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+      "type": "chat",
+      "context": 256000,
+      "free": true,
+      "scores": {
+        "intelligence": 55,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "nemotron-3-ultra-550b-a55b",
+      "provider": "openrouter",
+      "upstream": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "NVIDIA: Nemotron 3 Ultra (free)",
+      "type": "chat",
+      "context": 1000000,
+      "free": true,
+      "scores": {
+        "intelligence": 82,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "nemotron-3.5-lightning",
+      "provider": "openrouter",
+      "upstream": "nvidia/nemotron-3.5-lightning:free",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "type": "chat",
+      "context": 1000000,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 75
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "nemotron-3.5-super-vl",
+      "provider": "openrouter",
+      "upstream": "nvidia/nemotron-3.5-super-vl:free",
+      "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+      "type": "chat",
+      "context": 1000000,
+      "free": true,
+      "scores": {
+        "intelligence": 74,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "laguna-s-2.1",
+      "provider": "openrouter",
+      "upstream": "poolside/laguna-s-2.1:free",
+      "name": "Poolside: Laguna S 2.1 (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "laguna-xs-2.1",
+      "provider": "openrouter",
+      "upstream": "poolside/laguna-xs-2.1:free",
+      "name": "Poolside: Laguna XS 2.1 (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "flint-v1.0",
+      "provider": "openrouter",
+      "upstream": "recursive/flint-v1.0:free",
+      "name": "Recursive: Flint (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "inkling-small",
+      "provider": "openrouter",
+      "upstream": "thinkingmachines/inkling-small:free",
+      "name": "Thinking Machines: Inkling Small (free)",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "scores": {
+        "intelligence": 55,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "inkling",
+      "provider": "openrouter",
+      "upstream": "thinkingmachines/inkling:free",
+      "name": "Thinking Machines: Inkling (free)",
+      "type": "chat",
+      "context": 1048576,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": true,
+        "reasoning": true,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "xing4.0-29b-a4b",
+      "provider": "openrouter",
+      "upstream": "xingchen-agi/xing4.0-29b-a4b:free",
+      "name": "XingChen: Xing4.0 29B A4B (free)",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 20,
+        "rpd": 50
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "provider": "ovh",
+      "upstream": "gpt-oss-120b",
+      "name": "gpt oss 120b",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 74,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    },
+    {
+      "id": "gpt-oss-20b",
+      "provider": "ovh",
+      "upstream": "gpt-oss-20b",
+      "name": "gpt oss 20b",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": true,
+        "coding": true
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    },
+    {
+      "id": "llama-3.3-70b",
+      "provider": "ovh",
+      "upstream": "Meta-Llama-3_3-70B-Instruct",
+      "name": "Meta Llama 3 3 70B Instruct",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 74,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    },
+    {
+      "id": "mistral-nemo-instruct-2407",
+      "provider": "ovh",
+      "upstream": "Mistral-Nemo-Instruct-2407",
+      "name": "Mistral Nemo Instruct 2407",
+      "type": "chat",
+      "context": 65536,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    },
+    {
+      "id": "mistral-small-3.2-24b-instruct-2506",
+      "provider": "ovh",
+      "upstream": "Mistral-Small-3.2-24B-Instruct-2506",
+      "name": "Mistral Small 3.2 24B Instruct 2506",
+      "type": "chat",
+      "context": 131072,
+      "free": true,
+      "scores": {
+        "intelligence": 55,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": false
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    },
+    {
+      "id": "qwen3.5-397b-a17b",
+      "provider": "ovh",
+      "upstream": "Qwen3.5-397B-A17B",
+      "name": "Qwen3.5 397B A17B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 82,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    },
+    {
+      "id": "qwen3.5-9b",
+      "provider": "ovh",
+      "upstream": "Qwen3.5-9B",
+      "name": "Qwen3.5 9B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 45,
+        "speed": 85
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    },
+    {
+      "id": "qwen3.6-27b",
+      "provider": "ovh",
+      "upstream": "Qwen3.6-27B",
+      "name": "Qwen3.6 27B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    },
+    {
+      "id": "qwen3.8-27b",
+      "provider": "ovh",
+      "upstream": "Qwen3.8-27B",
+      "name": "Qwen3.8 27B",
+      "type": "chat",
+      "context": 262144,
+      "free": true,
+      "scores": {
+        "intelligence": 60,
+        "speed": 55
+      },
+      "caps": {
+        "tools": true,
+        "vision": false,
+        "reasoning": false,
+        "coding": true
+      },
+      "auto": true,
+      "limits": {
+        "rpm": 2
+      }
+    }
+  ]
+}
